@@ -1,0 +1,16 @@
+target/
+.mvn/
+mvnw
+mvnw.cmd
+.git/
+.gitignore
+Dockerfile
+docker-compose.yaml
+client_secret_860581685647-r9a9veg9h1c6rvlcip0vbno7jn50ef34.apps.googleusercontent.com
+encoded.txt
+mysql/
+redis/
+.idea/
+*.iml
+.env
+.env.example

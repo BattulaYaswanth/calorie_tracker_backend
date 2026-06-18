@@ -1,0 +1,53 @@
+server:
+  port: ${PORT:8080}
+spring:
+  application:
+    name: calorie_tracker_backend
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+  data:
+    redis:
+      port: ${REDIS_PORT}
+      url: ${REDIS_URL}
+
+  ai:
+    openai:
+      api-key: ${GROQ_API_KEY}
+      base-url: ${GROQ_BASE_URL}
+      chat:
+        model: ${GROQ_MODEL}
+        temperature: ${GROQ_TEMPERATURE}
+r2:
+  account-id: ${r2_account-id}
+  access-key: ${r2_access-key}
+  secret-key: ${r2_secret-key}
+  bucket: ${r2_bucket}
+  token: ${r2_token}
+  url: ${r2_url}
+
+mj:
+  api-key: ${MJ_API_KEY}
+  secret-key: ${MJ_SECRET_KEY}
+resend: ${RESEND_API}
+presigned-url: ${PRESIGNED_URL}
+kind: Application
+jwt:
+  secret: ${JWT_SECRET:mysecretkeymysecretkeymysecretkey123456}
+ACCESS:
+  EXPIRATION: ${ACCESS_EXPIRATION:1000 * 60 * 5}
+REFRESH:
+  EXPIRATION: ${REFRESH_EXPIRATION:1000L * 60 * 60 * 24 * 7}
+GCP_ENCODED_KEY: ${GCP_ENCODED_KEY}
+app:
+  cors:
+    allowed-origins: ${ALLOWED_ORIGINS:http://localhost:3000}
+
+logging:
+  level:
+    org:
+      flywaydb: warn
